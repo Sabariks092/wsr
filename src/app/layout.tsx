@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Rye, Poppins } from "next/font/google";
 import "./globals.css";
 
@@ -14,9 +14,39 @@ const poppins = Poppins({
   subsets: ["latin"],
 });
 
+// Vercel supplies the production domain at build time, so link previews keep
+// working if the domain changes.
+const siteUrl = process.env.VERCEL_PROJECT_PRODUCTION_URL
+  ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
+  : "https://questrionyx.vercel.app";
+
+const siteName = "Wild South Raiders";
+const title = "Wild South Raiders — South India's Tamil Podcast";
+const description =
+  "A deep dive into politics, history, pop culture, and cinematic lore. Recorded weekly in Tamil.";
+
+// The preview image comes from opengraph-image.jpg and twitter-image.jpg in this folder.
 export const metadata: Metadata = {
-  title: "Wild South Raiders",
-  description: "A premium Western adventure game portal and design playground built for Wild South Raiders.",
+  metadataBase: new URL(siteUrl),
+  title,
+  description,
+  openGraph: {
+    type: "website",
+    url: "/",
+    siteName,
+    title,
+    description,
+    locale: "en_IN",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title,
+    description,
+  },
+};
+
+export const viewport: Viewport = {
+  themeColor: "#C91A1A",
 };
 
 export default function RootLayout({
