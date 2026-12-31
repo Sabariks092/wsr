@@ -6,10 +6,10 @@ import { motion } from "framer-motion";
 import { Play, ThumbsUp } from "lucide-react";
 
 // Manually imported images
-import kovil from "@/app/assets/images/episodes/kovil.webp";
-import goc from "@/app/assets/images/episodes/gameofcaste.webp";
-import pea from "@/app/assets/images/episodes/post-election-analysis.webp";
-import mumbai from "@/app/assets/images/episodes/maja-mumbai.webp";
+import enghe from "@/app/assets/images/episodes/enghe-brahmanan-roast.webp";
+import dorothy from "@/app/assets/images/episodes/dorothy.webp";
+import influencer from "@/app/assets/images/episodes/influencer-dystopia.webp";
+import civilWar from "@/app/assets/images/episodes/wsr-civil-war.webp";
 
 interface Episode {
     title: string;
@@ -19,34 +19,35 @@ interface Episode {
     link: string;
 }
 
+// Latest four episodes, newest first.
 const episodesList: Episode[] = [
     {
-        title: "கோவில் யாருக்கு சொந்தம்?",
-        episodeNumber: "S01E01",
-        description: "A deep dive into the history, administration, and entry rights of temples in Tamil Nadu under the HR&CE department.",
-        image: kovil,
-        link: "https://open.spotify.com/show/3Vyzr177KDIGxUPjEHzfMD#login",
+        title: "Enghe Brahmanan Roast",
+        episodeNumber: "S01E24",
+        description: "A Periyarist roast of Cho Ramaswamy's Enge Brahmanan, with satire and teeth.",
+        image: enghe,
+        link: "https://open.spotify.com/episode/2MLCYLjih7ctwQIjMOzFJd",
     },
     {
-        title: "Game of Caste",
-        episodeNumber: "S01E05",
-        description: "An in-depth critical analysis of the origin, structure, and evolution of the caste system throughout history.",
-        image: goc,
-        link: "https://open.spotify.com/episode/2YQjiWo1iEZkjmLzGSXHxU",
+        title: "Dorothy Discussion",
+        episodeNumber: "S01E23",
+        description: "Unpacking the film Dorothy and the real-life struggles of transgender people.",
+        image: dorothy,
+        link: "https://open.spotify.com/episode/7ncR7iPKWN07OT3Xs0Kunb",
     },
     {
-        title: "Maja Mumbai",
-        episodeNumber: "S01E09",
-        description: "The gang recounts their epic trip to the Spotify office in Mumbai, sharing creator meet stories and urban adventures.",
-        image: mumbai,
-        link: "https://open.spotify.com/episode/6ad0Je0yxtxujqTvIglhhC",
+        title: "Influencer Dystopia",
+        episodeNumber: "S01E22",
+        description: "The economics, psychology, and social impact of influencer culture.",
+        image: influencer,
+        link: "https://open.spotify.com/episode/2rljpJe37hUUnlomD5jFLn",
     },
     {
-        title: "Post Election Analysis 2026",
-        episodeNumber: "S01E15",
-        description: "A sharp, unfiltered look at the 2026 Tamil Nadu assembly elections, analyzing voting patterns and alliance results.",
-        image: pea,
-        link: "https://open.spotify.com/episode/2xXMIz7v1j6K16KHsGKhsm",
+        title: "WSR Civil War",
+        episodeNumber: "S01E21",
+        description: "What happens when we stop agreeing? The raiders split into two sides.",
+        image: civilWar,
+        link: "https://open.spotify.com/episode/6aTtCoKfZ2a4c7uGre0pvg",
     },
 ];
 
@@ -64,10 +65,10 @@ export default function Episodes() {
                 {/* Section Header */}
                 <div className="text-center pb-4">
                     <span className="text-desert-orange font-display text-xs sm:text-sm tracking-[0.3em] uppercase block mb-3 text-shadow-cinematic">
-                        Most Played Dispatches
+                        Fresh Dispatches
                     </span>
                     <h2 className="font-display text-3xl sm:text-3xl md:text-5xl text-vintage-beige tracking-[0.05em] uppercase text-shadow-gold">
-                        Top Streamed Episodes
+                        Latest Episodes
                     </h2>
                 </div>
 
